@@ -1,3 +1,3 @@
-Run `curl https://raw.githubusercontent.com/codetheweb/Pigeon/master/bootstrap.sh | sudo sh`.  That's it.
+Run `curl http://git.io/vE3qX | sudo sh`.  That's it.
 
 The script has only been tested on the Raspberry Pi, but it should work on most Linux systems.  If you run into trouble, take a look at the script - it's pretty simple.  Otherwise, open an [Issue](https://github.com/codetheweb/Pigeon/issues).
