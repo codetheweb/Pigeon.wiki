@@ -1,9 +1,9 @@
-Either `ssh` into your board or connect a monitor if the board supports it.  Most likely, there is a tutorial available online for your specific board.  Here are some tutorials for common boards:
+Either SSH into your board or connect a monitor if the board supports it.  Most likely, there is a tutorial available online to setup SSH for your specific board.  Here are some tutorials for common boards:
 - [Raspberry Pi](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 - [Beagle Bone](https://learn.adafruit.com/ssh-to-beaglebone-black-over-usb/overview)
 - [C.H.I.P.](http://getchip.github.io/chipdocs/#ssh)
 
-Once you have a terminal, run `curl http://git.io/vE3qX -L | sudo sh`.  That's it.
+Once you have a command line prompt, run `curl http://git.io/vE3qX -L | sudo sh`.  That's it.
 
 To access Pigeon, type in the IP address supplied at the end of the install script into your browser.
 
